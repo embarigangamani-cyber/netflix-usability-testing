@@ -1,0 +1,60 @@
+# Netflix Usability Testing Report
+
+## Introduction
+
+This project evaluates the usability of Netflix’s web interface.
+
+The study focuses on:
+- Navigation
+- Homepage usability
+- User satisfaction
+- Interface clarity
+
+---
+
+## Objectives
+
+1. Analyze ease of navigation.
+2. Identify usability issues.
+3. Measure user satisfaction.
+4. Suggest interface improvements.
+
+---
+
+## Methodology
+
+Moderated usability testing was conducted.
+
+Tools used:
+- Browser
+- Screenshots
+- Observation notes
+- Survey questionnaire
+
+Participants observed Netflix homepage and interface elements.
+
+---
+
+## Findings
+
+1. Users easily recognized navigation options.
+2. Homepage layout was visually attractive.
+3. Some users found homepage crowded.
+4. Subscription requirement restricted feature testing.
+
+---
+
+## Recommendations
+
+1. Reduce homepage clutter.
+2. Improve accessibility visibility.
+3. Allow limited guest interaction before sign-in.
+4. Improve autoplay controls.
+
+---
+
+## Conclusion
+
+Netflix provides a visually appealing and user-friendly interface.
+
+However, usability improvements related to accessibility, clutter reduction, and user control can further improve user experience.

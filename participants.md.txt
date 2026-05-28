@@ -1,0 +1,17 @@
+# Participants
+
+The usability testing was conducted with 5 participants having different levels of experience using Netflix.
+
+| User ID | Age | Experience Level |
+|----------|-----|------------------|
+| U1 | 18 | Beginner |
+| U2 | 20 | Intermediate |
+| U3 | 21 | Advanced |
+| U4 | 19 | Beginner |
+| U5 | 22 | Intermediate |
+
+## Participant Selection Criteria
+
+- Participants should have basic internet knowledge.
+- Participants may or may not be regular Netflix users.
+- Different experience levels were selected to observe usability differences.

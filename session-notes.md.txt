@@ -1,0 +1,36 @@
+# Session Notes
+
+## User U1
+
+Task: Search for Stranger Things
+
+Observation:
+- User quickly used search bar.
+- No confusion observed.
+
+Issues:
+- None
+
+---
+
+## User U2
+
+Task: Change Subtitle Language
+
+Observation:
+- User struggled finding subtitle settings.
+
+Issues:
+- Settings menu difficult to notice.
+
+---
+
+## User U3
+
+Task: Browse Categories
+
+Observation:
+- User navigated categories successfully.
+
+Issues:
+- Homepage looked crowded.

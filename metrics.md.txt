@@ -1,0 +1,21 @@
+# Usability Metrics
+
+The following usability metrics were used to evaluate Netflix’s web platform:
+
+## 1. Task Completion Rate
+Measures whether users successfully completed assigned tasks.
+
+## 2. Time on Task
+Measures the amount of time users needed to complete tasks.
+
+## 3. Error Rate
+Counts the number of mistakes or failed attempts made by users.
+
+## 4. User Satisfaction
+Measures how satisfied participants were with the interface experience.
+
+## 5. Navigation Efficiency
+Evaluates how easily users moved through the platform.
+
+## 6. Learnability
+Measures how quickly new users understood the interface.

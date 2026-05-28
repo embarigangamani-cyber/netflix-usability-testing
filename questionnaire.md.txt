@@ -1,0 +1,44 @@
+# User Feedback Questionnaire
+
+Participants were asked the following questions after completing the usability testing tasks.
+
+---
+
+## Section 1 — Ease of Use
+
+1. Was Netflix easy to navigate?
+- Yes / No
+
+2. Was the search feature easy to use?
+- Yes / No
+
+3. Were categories and recommendations understandable?
+- Yes / No
+
+---
+
+## Section 2 — Satisfaction Rating
+
+Rate the following from 1 to 5.
+
+| Feature | Rating (1–5) |
+|----------|--------------|
+| Navigation | |
+| Search Functionality | |
+| Visual Design | |
+| Playback Experience | |
+| Overall Experience | |
+
+---
+
+## Section 3 — Open Feedback
+
+1. Which feature did you like the most?
+
+2. Did you face any confusion while using Netflix?
+
+3. Which part of the interface was difficult to use?
+
+4. What improvements would you suggest?
+
+5. Any additional comments?

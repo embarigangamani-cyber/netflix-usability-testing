@@ -1,0 +1,7 @@
+# Recommendations
+
+1. Reduce homepage clutter for new users.
+2. Add clearer feature explanations for non-subscribers.
+3. Allow limited preview access before sign-in.
+4. Improve accessibility settings visibility.
+5. Add better control over autoplay previews.

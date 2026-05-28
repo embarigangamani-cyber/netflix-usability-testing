@@ -1,0 +1,81 @@
+# Test Scenarios and Tasks
+
+The following tasks were assigned to participants during usability testing.
+
+---
+
+## Task 1 — Search for a Series
+
+### Scenario
+You want to watch the series "Stranger Things".
+
+### Objective
+Use the search feature to find the series.
+
+### Success Criteria
+- User finds the series within 1 minute.
+
+---
+
+## Task 2 — Add Content to My List
+
+### Scenario
+You want to save a movie to watch later.
+
+### Objective
+Add a movie or series to "My List".
+
+### Success Criteria
+- Content successfully added to My List.
+
+---
+
+## Task 3 — Browse Action Category
+
+### Scenario
+You want to explore action movies.
+
+### Objective
+Navigate to the Action category.
+
+### Success Criteria
+- User reaches category without assistance.
+
+---
+
+## Task 4 — Play a Trailer
+
+### Scenario
+You want to preview a movie before watching.
+
+### Objective
+Play a trailer successfully.
+
+### Success Criteria
+- Trailer starts without confusion.
+
+---
+
+## Task 5 — Change Subtitle Language
+
+### Scenario
+You want subtitles in another language.
+
+### Objective
+Change subtitle settings during playback.
+
+### Success Criteria
+- Subtitle language changed successfully.
+
+---
+
+## Task 6 — Continue Watching Content
+
+### Scenario
+You want to continue previously watched content.
+
+### Objective
+Locate and open Continue Watching section.
+
+### Success Criteria
+- User resumes content successfully.

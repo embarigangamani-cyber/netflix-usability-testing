@@ -1,0 +1,11 @@
+# Research Questions
+
+This usability study aims to answer the following questions:
+
+1. Can users easily search for movies and series on Netflix?
+2. Is Netflix navigation intuitive for new users?
+3. Can users quickly find categories and recommendations?
+4. Are subtitle and playback settings easy to access?
+5. Do users experience confusion while browsing content?
+6. How satisfied are users with the overall interface?
+7. Which usability issues occur most frequently?

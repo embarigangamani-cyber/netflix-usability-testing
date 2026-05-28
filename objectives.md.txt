@@ -1,0 +1,12 @@
+# Objectives
+
+The main objective of this project is to evaluate the usability of Netflix’s web platform.
+
+## Goals
+
+1. Analyze how easily users can navigate Netflix.
+2. Evaluate the effectiveness of the search feature.
+3. Measure task completion success rates.
+4. Identify usability problems faced by users.
+5. Collect user feedback on the interface experience.
+6. Suggest improvements for better user experience.

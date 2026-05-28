@@ -1,0 +1,32 @@
+# Methodology
+
+## Testing Type
+Moderated usability testing was conducted on Netflix’s web platform.
+
+## Testing Environment
+- Platform: Netflix Website
+- Device: Laptop/Desktop
+- Internet Connection: Stable broadband connection
+
+## Tools Used
+- Google Meet for remote sessions
+- OBS Studio for screen recording
+- Google Forms for collecting feedback
+- Microsoft Excel for data analysis
+
+## Testing Procedure
+
+1. Participants were introduced to the testing session.
+2. Users were assigned predefined tasks.
+3. Participants were asked to think aloud while performing tasks.
+4. User actions, errors, and completion times were observed.
+5. Feedback was collected after task completion.
+6. Results were analyzed to identify usability issues.
+
+## Observation Method
+The observer recorded:
+- Navigation behavior
+- User confusion
+- Errors made
+- Time taken for tasks
+- User feedback

@@ -1,0 +1,22 @@
+# Findings
+
+## Positive Findings
+
+1. Users easily understood the homepage layout.
+2. Navigation menu was clear and visible.
+3. Buttons and categories were easy to identify.
+
+---
+
+## Usability Issues
+
+1. Subscription requirement limits feature access.
+2. Some users may find the homepage crowded.
+3. Autoplay previews can distract users.
+
+---
+
+## User Behavior
+
+1. Users focused mainly on the navigation menu.
+2. Most users understood the interface quickly.
